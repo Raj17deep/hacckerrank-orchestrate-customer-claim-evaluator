@@ -1,0 +1,11 @@
+.env
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+code/.cache/
+code/pipeline/__pycache__/
+code/pipeline/providers/__pycache__/
+code/evaluation/__pycache__/
